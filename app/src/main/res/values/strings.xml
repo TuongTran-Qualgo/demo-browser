@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">KinShield</string>
+    <string name="home_greeting">Hello Android</string>
+    <string name="checking_scam_message">KinShield is checking for scam</string>
+    <string name="scam_report_title">Safety report</string>
+    <string name="scam_report_body">This link matched demo scam keywords. Opening it may be unsafe.</string>
+    <string name="scam_report_keywords_label">Matched keywords: %s</string>
+    <string name="scam_report_close">Close</string>
+    <string name="scam_report_open_in_browser">Open in browser</string>
+    <string name="choose_browser_title">Open with</string>
+</resources>
